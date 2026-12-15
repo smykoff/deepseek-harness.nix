@@ -1,6 +1,6 @@
 {
-  "version": "0.2.2-rc.5",
-  "npmDepsHash": "sha256-fG+QV1ZX/e89OJuTXPTuXUaWk0igYpYzHfV1351Dgsk=",
+  "version": "0.3.0-rc.2",
+  "npmDepsHash": "sha256-UX+3JdXuY+JN1THZ/knkZdOBGMhLSWDmiHLv6/zyKZ8=",
   "node": {
     "version": "24.21.0",
     "x86_64-linux": {
